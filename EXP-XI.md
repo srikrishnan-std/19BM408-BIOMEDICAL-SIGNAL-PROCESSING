@@ -27,9 +27,24 @@ Spectral analysis helps in identifying EEG rhythms such as alpha and beta waves,
 6) Identify dominant frequency components.
 
 # MATLAB CODE :
-
+% EEG Spectral Analysis using Welch Method
+load('EEGdata.mat'); % EEG and fs
+fs = double(fs); % ensure fs is double
+% Welch parameters
+nfft = 512; % FFT length
+window = hamming(nfft); % Hamming window
+noverlap = nfft/2; % 50% overlap
+% Compute PSD
+[Pxx,f] = pwelch(EEG,window,noverlap,nfft,fs);
+% Plot PSD
+figure;
+plot(f,10*log10(Pxx));
+xlabel('Frequency (Hz)');
+ylabel('Power/Frequency (dB/Hz)');
+title('EEG Power Spectral Density (Welch Method)');
+grid on;
 # OUTPUT GRAPH :
+<img width="577" height="449" alt="image" src="https://github.com/user-attachments/assets/180da830-ad18-44f7-9372-cf6005e1fdcd" />
 
 # RESULT :
 The EEG signal spectrum was successfully obtained using FFT and frequency components were analyzed.
-
