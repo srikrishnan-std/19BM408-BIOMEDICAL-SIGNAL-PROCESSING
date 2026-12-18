@@ -28,8 +28,42 @@ Where:
 	7)Stop the program
 
 # MATLAB CODE :
-
+clc;
+clear;
+% Input signal
+x = [1 2 3 4];
+N = length(x);
+% Compute DFT
+X = fft(x);
+% Compute IDFT
+x_rec = ifft(X);
+% Frequency vector
+k = 0:N-1;
+% Plot results
+subplot(2,2,1);
+stem(0:N-1, x);
+title('Input Sequence x[n]');
+xlabel('n'); ylabel('x[n]'); grid on;
+subplot(2,2,2);
+stem(k, abs(X));
+title('Magnitude Spectrum');
+xlabel('k'); ylabel('|X[k]|'); grid on;
+subplot(2,2,3);
+stem(k, angle(X));
+title('Phase Spectrum');
+xlabel('k'); ylabel('∠X[k]'); grid on;
+subplot(2,2,4);
+stem(0:N-1, real(x_rec));
+title('Reconstructed Sequence from IDFT');
+xlabel('n'); ylabel('x[n]'); grid on;
 # OUTPUT GRAPH :
+<img width="896" height="615" alt="image" src="https://github.com/user-attachments/assets/10a4ecde-8eaa-4a45-99cd-87c10a9e7474" />
+
+# Result :
+Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
+
+
+
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
