@@ -74,14 +74,17 @@ title('Phase Response');
 xlim([0 1]);
 ylim([-4 4]);
 # MATLAB CODE :
-<img width="900" height="1600" alt="70d2e2dd-2065-4cb9-bfde-4ef12e2083cc" src="https://github.com/user-attachments/assets/f71aa1ef-35b1-4564-9525-12f36948440e" />
-<img width="900" height="1600" alt="8d4d5665-31b8-455b-a329-8dffea28422c" src="https://github.com/user-attachments/assets/82412b38-ea94-464f-9ab7-d941f373eeff" />
+<img width="900" height="1600" alt="61c66c98-23b6-4b21-a254-585b01d12910" src="https://github.com/user-attachments/assets/3de04572-26da-471b-85a2-dc408638eeba" />
+<img width="900" height="1600" alt="da714e6a-4f90-4258-a4ce-c083376ad6a3" src="https://github.com/user-attachments/assets/37a604d1-1f33-4f52-8ec8-f92c4267e2be" />
+
 
 
 # OUTPUT GRAPH :
-<img width="900" height="1600" alt="9c5f03f1-c8a6-45b5-9e7d-522765f73fd5" src="https://github.com/user-attachments/assets/10577bf3-943c-49a6-a1a5-9c1016ed6fe5" />
+<img width="900" height="1600" alt="f2f0ac21-272d-47de-940e-aa1a2c34d278" src="https://github.com/user-attachments/assets/1f4e87a3-3a42-4abf-a1c9-ee7575280551" />
+
 
 
 # RESULT :
-<img width="900" height="1600" alt="c8526e8a-d254-4e5f-a613-50c82318994e" src="https://github.com/user-attachments/assets/2a005280-5031-4483-aa78-3475f1d91145" />
+<img width="900" height="1600" alt="aa5d6281-2969-4ce9-8094-0b0aa20c6252" src="https://github.com/user-attachments/assets/8787cf04-0da4-42c4-b935-2e6e4182f240" />
+
 
