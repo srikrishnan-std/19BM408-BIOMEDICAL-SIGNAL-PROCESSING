@@ -51,49 +51,15 @@ Twiddle factors are applied after subtraction
 6)Stop the program
 
 # MATLAB CODE :
-clc;
-clear;
-x = [1, 2, 3, 4, 5, 6, 7, 8]; % Input sequence
-N = length(x);
-stages = log2(N);
-% Bit-reversal ordering
-bitrev = bitrevorder(0:N-1) + 1;
-X = x(bitrev);
-% DIF FFT Computation
-for stage = 1:stages
- half = 2^(stage-1);
- step = 2^stage;
- for k = 0:half-1
- twiddle = exp(-1j*2*pi*k/step);
- for m = k+1:step:N
- temp = X(m) + X(m+half);
- diff = (X(m) - X(m+half)) * twiddle;
- X(m) = temp;
- X(m+half) = diff;
- end
- end
-end
-disp('Frequency Domain Output X(k):');
-disp(X);
-% Magnitude and Phase
-magX = abs(X);
-phaseX = angle(X);
-% Plotting
-k = 0:N-1;
-subplot(2,1,1);
-stem(k, magX);
-title('Magnitude Spectrum');
-xlabel('Frequency Index k');
-ylabel('|X(k)|');
-subplot(2,1,2);
-stem(k, phaseX);
-title('Phase Spectrum');
-xlabel('Frequency Index k');
-ylabel('∠X(k)');
+<img width="1600" height="1200" alt="fa02c5bc-5bdd-407d-b627-778f2bc1bf17" src="https://github.com/user-attachments/assets/80d70002-381a-4433-975d-505c9dbd86c5" />
+<img width="1200" height="1600" alt="8c614d35-0510-477f-aab0-e69156de746c" src="https://github.com/user-attachments/assets/bb9a57fb-c55e-4187-afcf-ad99a56d5a1d" />
+
 # OUTPUT GRAPH :
-<img width="867" height="625" alt="image" src="https://github.com/user-attachments/assets/1cdbc7ea-71a5-4925-aa9a-c65ac6a552e8" />
+<img width="1200" height="1600" alt="bc4261cb-6e09-4be3-8265-685e826e9346" src="https://github.com/user-attachments/assets/ef10f13d-4bd8-458f-8256-29d4cf91a4a8" />
+
 
 # RESULT :
-Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Frequency (DIF) FFT algorithm in MATLAB.
+<img width="1200" height="1600" alt="1d5b2090-4c76-4dbf-b327-7974382fbbce" src="https://github.com/user-attachments/assets/12b7e876-c04f-4599-b586-efb5663a31e6" />
+
 
 
