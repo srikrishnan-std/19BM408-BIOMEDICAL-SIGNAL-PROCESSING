@@ -63,60 +63,14 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
-clc;
-clear;
-close all;
-% Input sequence
-x = [1 2 3 4 5 6 7 8];
-N = length(x);
-% Check if N is power of 2
-if mod(log2(N),1) ~= 0
- error('Length of input must be a power of 2');
-end
-% Bit reversal
-n = 0:N-1;
-bin_index = bitrevorder(n+1);
-x = x(bin_index);
-% FFT computation (Radix-2 DIT)
-stages = log2(N);
-X = x;
-for stage = 1:stages
- m = 2^stage; 
- half_m = m/2;
- Wm = exp(-1j*2*pi/m);
- for k = 0:(N/m - 1)
- for j = 0:half_m-1
- t = Wm^j * X(k*m + j + half_m + 1);
- u = X(k*m + j + 1);
- X(k*m + j + 1) = u + t;
- X(k*m + j + half_m + 1) = u - t;
-end
-end
-end
-end
-% Magnitude and phase
-magX = abs(X);
-phaseX = angle(X);
-% Plot input, magnitude, and phase
-subplot(3,1,1);
-stem(0:N-1, x, 'filled');
-xlabel('n'); ylabel('Amplitude');
-title('Input Sequence (Time Domain)');
-grid on;
-subplot(3,1,2);
-stem(0:N-1, magX, 'filled');
-xlabel('k'); ylabel('|X(k)|');
-title('Magnitude Spectrum');
-grid on;
-subplot(3,1,3);
-stem(0:N-1, phaseX, 'filled');
-xlabel('k'); ylabel('Phase (radians)');
-title('Phase Spectrum')
-grid on;
-# OUTPUT GRAPH :
-<img width="811" height="426" alt="image" src="https://github.com/user-attachments/assets/38b19329-d3bc-4fec-a708-41250bd8bd03" />
+<img width="1600" height="1200" alt="522d2ea7-252f-4e79-b89c-981508f29c3d" src="https://github.com/user-attachments/assets/748d3896-d42e-4370-bca4-9feb4ae8f7b3" />
+<img width="1600" height="1200" alt="7d8da301-b2b5-4ca9-abed-7c9ccfb2e2c6" src="https://github.com/user-attachments/assets/6831343c-a39d-4c3b-bb70-da865effcbdb" />
+<img width="1600" height="1200" alt="7d9585b7-a52c-4b80-bbdc-aebc6f581a04" src="https://github.com/user-attachments/assets/e5b0dcaa-30e8-45bd-b2a7-98dcbf63f169" />
 
+# OUTPUT GRAPH :
+<img width="1200" height="1600" alt="e96926de-ec8b-4bc7-b446-563400a043d9" src="https://github.com/user-attachments/assets/2b8f2171-282e-407f-88bc-62071983398b" />
 # RESULT:
-A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
+<img width="1600" height="1200" alt="7e41315c-f96d-4db9-b7aa-319bcaed54ea" src="https://github.com/user-attachments/assets/edc766f1-983d-418d-b2a0-2d7715fba31a" />
+
 
 
