@@ -74,10 +74,14 @@ title('Phase Response');
 xlim([0 1]);
 ylim([-4 4]);
 # MATLAB CODE :
+<img width="900" height="1600" alt="70d2e2dd-2065-4cb9-bfde-4ef12e2083cc" src="https://github.com/user-attachments/assets/f71aa1ef-35b1-4564-9525-12f36948440e" />
+<img width="900" height="1600" alt="8d4d5665-31b8-455b-a329-8dffea28422c" src="https://github.com/user-attachments/assets/82412b38-ea94-464f-9ab7-d941f373eeff" />
 
 
 # OUTPUT GRAPH :
-<img width="572" height="423" alt="image" src="https://github.com/user-attachments/assets/769fd4dc-3352-48f9-b352-5c2513fed9c7" />
+<img width="900" height="1600" alt="9c5f03f1-c8a6-45b5-9e7d-522765f73fd5" src="https://github.com/user-attachments/assets/10577bf3-943c-49a6-a1a5-9c1016ed6fe5" />
+
 
 # RESULT :
-The FIR filter was designed using Hanning window.
+<img width="900" height="1600" alt="c8526e8a-d254-4e5f-a613-50c82318994e" src="https://github.com/user-attachments/assets/2a005280-5031-4483-aa78-3475f1d91145" />
+
