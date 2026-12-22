@@ -63,14 +63,15 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
-<img width="1600" height="1200" alt="522d2ea7-252f-4e79-b89c-981508f29c3d" src="https://github.com/user-attachments/assets/748d3896-d42e-4370-bca4-9feb4ae8f7b3" />
-<img width="1600" height="1200" alt="7d8da301-b2b5-4ca9-abed-7c9ccfb2e2c6" src="https://github.com/user-attachments/assets/6831343c-a39d-4c3b-bb70-da865effcbdb" />
-<img width="1600" height="1200" alt="7d9585b7-a52c-4b80-bbdc-aebc6f581a04" src="https://github.com/user-attachments/assets/e5b0dcaa-30e8-45bd-b2a7-98dcbf63f169" />
+<img width="1200" height="1600" alt="3279310a-7b4f-4686-b8ea-16a7d6b596c8" src="https://github.com/user-attachments/assets/05f928a6-2c39-4693-aa87-9e6f194e9ac4" />
+<img width="1200" height="1600" alt="724238f7-a1a8-43ed-a2aa-af05b9736ceb" src="https://github.com/user-attachments/assets/eacbe6f4-fddf-46ee-a93f-1537984fdf48" />
+
 
 # OUTPUT GRAPH :
-<img width="1200" height="1600" alt="e96926de-ec8b-4bc7-b446-563400a043d9" src="https://github.com/user-attachments/assets/2b8f2171-282e-407f-88bc-62071983398b" />
+<img width="1200" height="1600" alt="bc96c564-4400-480f-a239-3f4d257875dc" src="https://github.com/user-attachments/assets/779d3474-665e-4659-993d-9da854b3c69d" />
+
 # RESULT:
-<img width="1600" height="1200" alt="7e41315c-f96d-4db9-b7aa-319bcaed54ea" src="https://github.com/user-attachments/assets/edc766f1-983d-418d-b2a0-2d7715fba31a" />
+<img width="1600" height="1200" alt="863469bb-3283-44fb-9029-31e417791c3b" src="https://github.com/user-attachments/assets/2bf51926-1f2f-4d21-b06c-f65e95abced1" />
 
 
 
