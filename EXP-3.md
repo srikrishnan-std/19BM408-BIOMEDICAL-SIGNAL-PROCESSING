@@ -49,41 +49,16 @@ Key Features of DIT-FFT :
 7)Stop the program
 
 # MATLAB CODE:
-clc;
-clear;
-close all;
-% Step 1: Define input sequence
-x = [2 1 2 1 1 1 2 1 2];
-N = length(x);
-% Step 2: Compute FFT
-X = fft(x);
-% Step 3: Compute magnitude and phase
-magX = abs(X);
-phaseX = angle(X);
-% Step 4: Plot results
-subplot(3,1,1);
-stem(0:N-1, x, 'filled');
-title('Input Sequence x(n)');
-xlabel('n');
-ylabel('Amplitude');
-grid on;
-subplot(3,1,2);
-stem(0:N-1, magX, 'filled');
-title('Magnitude Spectrum');
-xlabel('Frequency Index k');
-ylabel('|X(k)|');
-grid on;
-subplot(3,1,3);
-stem(0:N-1, phaseX, 'filled');
-title('Phase Spectrum');
-xlabel('Frequency Index k');
-ylabel('Phase (radians)');
-grid on;
+
+<img width="1200" height="1600" alt="eca3bb1c-c61c-4171-a7e1-d38fd453d41d" src="https://github.com/user-attachments/assets/7ee24356-1b37-4ca8-ad77-173350e67919" />
+<img width="1600" height="1200" alt="5e6d7b46-1dc9-46be-a7ea-27abee7200fb" src="https://github.com/user-attachments/assets/59b7b902-a730-4e66-b42f-5882bc7a0dab" />
 # OUTPUT GRAPH :
-<img width="1651" height="608" alt="image" src="https://github.com/user-attachments/assets/a655112a-85b4-43bf-b3c1-5391d87dc4fb" />
+<img width="1200" height="1600" alt="f3aab39f-95b7-47c2-a79a-9e8e8807ffee" src="https://github.com/user-attachments/assets/169bb473-a007-41be-90ef-3a935330e43a" />
+
 
 # RESULT:
-Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
+<img width="1200" height="1600" alt="a5af2c7a-901f-477f-910f-02b4070a52fc" src="https://github.com/user-attachments/assets/c31bc7de-e90b-4185-a794-7581a166042d" />
+
 
 
 
