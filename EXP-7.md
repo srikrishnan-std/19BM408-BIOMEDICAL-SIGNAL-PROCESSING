@@ -38,14 +38,15 @@ h(n)=h_d (n)⋅w(n)
 6.	Plot frequency response
 
 # MATLAB CODE :
-<img width="1600" height="1200" alt="7664fea7-8b07-4bf5-9c5d-ba26ba0c921b" src="https://github.com/user-attachments/assets/9cb28eb8-842b-4f4f-befb-2f55104523f6" />
-<img width="1600" height="1200" alt="5affcae2-b9f5-43e7-87a5-85cce7f40232" src="https://github.com/user-attachments/assets/f38fc020-5af0-43b4-8868-90de6daff9ee" />
-<img width="1600" height="1200" alt="1165dc8b-5acb-4b50-8832-a2f49b8235bd" src="https://github.com/user-attachments/assets/e5bd8422-f7f9-40af-a60a-43bcd766fa16" />
+<img width="900" height="1600" alt="eaca9761-c03b-4e25-8607-009eda44fc0d" src="https://github.com/user-attachments/assets/95909f9a-8623-4574-a152-e241d95bb78b" />
+<img width="900" height="1600" alt="dba2ee3b-94bf-49cc-9e47-a03e02f9a117" src="https://github.com/user-attachments/assets/c0911913-b91c-4e5a-8696-bed3b922e704" />
+
 
 # OUTPUT GRAPH :
-<img width="1600" height="1200" alt="ae18e5c0-b484-4fc6-8917-88ef59addf84" src="https://github.com/user-attachments/assets/736fa4da-a5bc-4ffb-a0b7-6e7df7f66eb8" />
+<img width="900" height="1600" alt="0d4e29af-87ad-4217-837d-cf8134b7d9cd" src="https://github.com/user-attachments/assets/0c08dafb-72ef-452e-a6e6-7cac8178c005" />
 
 
 # RESULT :
-<img width="1600" height="1200" alt="61f91ab4-5130-4f68-976f-5cebefed10bc" src="https://github.com/user-attachments/assets/181e53a1-3b33-4a43-a72e-e343a60e0b53" />
+<img width="900" height="1600" alt="dfa2fb82-6a30-483e-8f88-4ec6fd0a8264" src="https://github.com/user-attachments/assets/52cb6aeb-68a5-4ac6-961c-d749cc838bfc" />
+
 
