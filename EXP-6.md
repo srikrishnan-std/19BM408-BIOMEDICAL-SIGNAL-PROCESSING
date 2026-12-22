@@ -67,15 +67,16 @@ Plot magnitude and phase response.
 7)Verify that the designed filter meets the given constraints.
 
 # MATLAB CODE :
-
-<img width="1200" height="1600" alt="3279310a-7b4f-4686-b8ea-16a7d6b596c8" src="https://github.com/user-attachments/assets/59a0c98b-9cc2-44b5-952c-516f8240cb9e" />
-<img width="1200" height="1600" alt="724238f7-a1a8-43ed-a2aa-af05b9736ceb" src="https://github.com/user-attachments/assets/acec98bd-43f1-478a-ab55-94b01ab52ee8" />
+<img width="1600" height="1200" alt="7664fea7-8b07-4bf5-9c5d-ba26ba0c921b" src="https://github.com/user-attachments/assets/69386cf8-7dad-4949-9ef0-f79a7c5e1e1d" />
+<img width="1600" height="1200" alt="5affcae2-b9f5-43e7-87a5-85cce7f40232" src="https://github.com/user-attachments/assets/58d7b396-82a2-4637-b5b2-17554e75eb96" />
+<img width="1600" height="1200" alt="1165dc8b-5acb-4b50-8832-a2f49b8235bd" src="https://github.com/user-attachments/assets/051c5be9-3806-4a75-9957-e5bd8710b1a1" />
 
 # OUTPUT GRAPH :
+<img width="1600" height="1200" alt="ae18e5c0-b484-4fc6-8917-88ef59addf84" src="https://github.com/user-attachments/assets/2393ce54-ae37-4978-a6eb-a95a63e5f37e" />
 
-<img width="1200" height="1600" alt="bc96c564-4400-480f-a239-3f4d257875dc" src="https://github.com/user-attachments/assets/68906d23-0ead-43a1-b944-3046815d0ca5" />
 
 
 # RESULT:
-<img width="1600" height="1200" alt="863469bb-3283-44fb-9029-31e417791c3b" src="https://github.com/user-attachments/assets/e8146482-ccc0-4668-8e60-d663a6411d42" />
+<img width="1600" height="1200" alt="61f91ab4-5130-4f68-976f-5cebefed10bc" src="https://github.com/user-attachments/assets/9b79b5bd-68da-428a-adc0-6b21b3f7756e" />
+
 
