@@ -35,38 +35,13 @@ MATLAB provides functions such as findpeaks() that help detect QRS complexes aut
 6.	Display the result.
 
 # MATLAB CODE :
-% ECG Signal Analysis in MATLAB
-% Step 1: Load the ECG signal
-load('ecg.mat'); % or use your own ECG data
-fs = 360; % Sampling frequency in Hz
-t = (0:length(ecg)-1)/fs;
-% Step 2: Plot the raw ECG signal
-figure;
-plot(t, ecg);
-title('Raw ECG Signal');
-xlabel('Time (s)');
-ylabel('Amplitude (mV)');
-% Step 3: Filter the signal (remove noise & baseline)
-ecg_filt = bandpass(ecg, [0.5 40], fs);
-% Step 4: Detect R-peaks
-[~, locs_R] = findpeaks(ecg_filt, 'MinPeakHeight', 0.5, 'MinPeakDistance', 0.25*fs);
-% Step 5: Calculate Heart Rate
-RR_intervals = diff(locs_R)/fs; % in seconds
-HR = 60 ./ RR_intervals; % in bpm
-Avg_HR = mean(HR);
-% Step 6: Plot filtered ECG with R-peaks
-figure;
-plot(t, ecg_filt); hold on;
-plot(locs_R/fs, ecg_filt(locs_R), 'ro');
-title(['Filtered ECG Signal with R-peaks | Avg HR = ', num2str(Avg_HR, '%.2f'), ' bpm']);
-xlabel('Time (s)');
-ylabel('Amplitude (mV)');
-legend('Filtered ECG','R-peaks');
-% Step 7: Display Results
-disp(['Average Heart Rate = ', num2str(Avg_HR, '%.2f'), ' bpm']);
+<img width="900" height="1600" alt="d3f66f67-49b0-4aee-99b3-178a8ad20fec" src="https://github.com/user-attachments/assets/5b0be90c-c6ac-41a0-bffa-75337fa7bede" />
+<img width="900" height="1600" alt="9553bae6-5adb-4eb0-985e-590de3f9231d" src="https://github.com/user-attachments/assets/dfd772c2-a4f6-4dbe-bb46-2a9fa0784730" />
+
 # OUTPUT GRAPH :
-<img width="547" height="388" alt="image" src="https://github.com/user-attachments/assets/8415e777-fe4f-4923-b2e4-f95b29c1a7a0" />
+<img width="900" height="1600" alt="47f202d7-6bdf-41be-838d-11a9aaade3fa" src="https://github.com/user-attachments/assets/eee41703-a2fc-45d9-8afc-39df2c4d06bb" />
+
 
 
 # RESULT :
-The ECG signal was analyzed and QRS complexes were successfully detected using MATLAB.
+<img width="900" height="1600" alt="6dfa98af-ebf4-4f30-b62c-7c04223fa78e" src="https://github.com/user-attachments/assets/5035fe84-3c56-47c1-b079-dd5d57a692f4" />
