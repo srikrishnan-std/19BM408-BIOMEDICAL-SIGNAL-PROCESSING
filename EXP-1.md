@@ -44,41 +44,16 @@ x(n)=a^n sin⁡(ωn)
 6.	Stop the program
 
 # MATLAB CODE:
-clc;
-clear;
-n = -10:10; %Timeindex
-% Impulse signal
-impulse = (n == 0);
-% Unit Step signal
-unit_step = (n >= 0);
-% Unit Ramp signal
-unit_ramp = n .* (n >= 0);
-% Sinusoidal signal
-sinusoid = sin(0.2 * pi * n);
-% Plotting
-figure;
-subplot(2,2,1);
-stem(n, impulse, 'filled');
-title('Impulse Signal');
-xlabel('n'); ylabel('δ[n]'); grid on;
-subplot(2,2,2);
-stem(n, unit_step, 'filled');
-title('Unit Step Signal');
-xlabel('n'); ylabel('u[n]'); grid on;
-subplot(2,2,3);
-stem(n, unit_ramp, 'filled');
-title('Unit Ramp Signal');
-xlabel('n'); ylabel('r[n]'); grid on;
-subplot(2,2,4);
-stem(n, sinusoid, 'filled');
-title('Sinusoidal Signal');
-xlabel('n'); ylabel('sin(0.2πn)'); grid on;
+<img width="1200" height="1600" alt="8500a111-0893-4cce-9357-2552990d2f84" src="https://github.com/user-attachments/assets/6009c022-61c1-4cbb-86d2-c996ad094814" />
+<img width="1200" height="1600" alt="be2533e1-9d96-4778-b889-fe78c6464776" src="https://github.com/user-attachments/assets/c211466e-bf6d-48eb-ba0d-a37e7c1c652d" />
+
+
 
 # OUTPUT GRAPH:
-<img width="837" height="625" alt="Screenshot 2026-12-17 205529" src="https://github.com/user-attachments/assets/1a9ad863-a107-41c6-a8fc-c436126ec6d9" />
+<img width="1200" height="1600" alt="473c42ed-30e1-4c19-b661-8054d13363d3" src="https://github.com/user-attachments/assets/5ecef181-4c09-4951-9bdf-becc38cc13be" />
 
 # Result :
-Thus, standard discrete-time signals were successfully generated and plotted using MATLAB.
+<img width="1200" height="1600" alt="b599b917-6119-496f-9c45-3300a1d6a19a" src="https://github.com/user-attachments/assets/aa1d070f-d930-4bf0-8994-e2ec1266bbbc" />
 
 
 
