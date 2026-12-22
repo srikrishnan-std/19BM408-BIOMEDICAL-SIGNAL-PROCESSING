@@ -30,12 +30,15 @@ Where hd(n) is ideal impulse response.
 5.	Plot magnitude & phase
 
 # MATLAB CODE :
-<img width="900" height="1600" alt="eaca9761-c03b-4e25-8607-009eda44fc0d" src="https://github.com/user-attachments/assets/a7be19e5-7431-4c26-a05c-16a7f4a59094" />
-<img width="900" height="1600" alt="dba2ee3b-94bf-49cc-9e47-a03e02f9a117" src="https://github.com/user-attachments/assets/c3644368-7b54-49ac-899d-af513d6ba2c8" />
+<img width="900" height="1600" alt="70d2e2dd-2065-4cb9-bfde-4ef12e2083cc" src="https://github.com/user-attachments/assets/c28ffff4-ace9-4571-9c0b-30d6d3fd279e" />
+<img width="900" height="1600" alt="8d4d5665-31b8-455b-a329-8dffea28422c" src="https://github.com/user-attachments/assets/c8e5490a-ec74-4d96-abfc-f16a526149a9" />
+
 
 # OUTPUT GRAPH :
-<img width="900" height="1600" alt="0d4e29af-87ad-4217-837d-cf8134b7d9cd" src="https://github.com/user-attachments/assets/6c5809f4-4b85-4501-9d26-82aee5b33c4a" />
+<img width="900" height="1600" alt="9c5f03f1-c8a6-45b5-9e7d-522765f73fd5" src="https://github.com/user-attachments/assets/a99d9665-0897-41f4-b2db-b5fe9acaf543" />
+
 
 
 # RESULT :
-<img width="900" height="1600" alt="dfa2fb82-6a30-483e-8f88-4ec6fd0a8264" src="https://github.com/user-attachments/assets/2b9c504f-3756-4fda-9c61-e4325883176e" />
+<img width="900" height="1600" alt="c8526e8a-d254-4e5f-a613-50c82318994e" src="https://github.com/user-attachments/assets/77fa1936-d24d-4fbb-893d-60af58651bc2" />
+
