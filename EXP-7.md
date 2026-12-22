@@ -38,37 +38,14 @@ h(n)=h_d (n)⋅w(n)
 6.	Plot frequency response
 
 # MATLAB CODE :
-Clear all
-Clc
-Wc1 = .4*pi;
-Wc2 = .65*pi;
-N=7
-H
-d = 
-zeros(1,N);
-a = (N-1)/2;
-Hna = 1-((wc2-wc1)/pi;
-K=1:1:((N-1)/2);
-n = k-1-((N-1)/2);
-hd(k) = (sin(wc1*n) - sin (wc2*n))./(pi*n);
-hn(k) = hd(k);
-Hn = [hn hna]
-a = (N-1)/2;
-w = 0:pi/16:pi;
-Hw1=hna*exp(-j*w*a);
-Hw2=0;
-For m=1:1:a
-Hw3=hn(m)*((exp(j*w*(1-m))) + (exp(-j*w*(1-m+2*a))));
-Hw2= Hw2+Hw3;
-End
-Hw=Hw2+Hw3
-H_mag=abs(Hw)
-Plot(w/pi,H_mag, ‘k’); grid;
-Title(‘Magnitude response’, ‘font weight’ , ‘b’);
-xlabel(‘Normalised frequency,\omega/\pi’, ‘font weight’, ‘b’);
-ylabel (‘Magnitude’, ‘font weight’, ‘b’);
+<img width="1600" height="1200" alt="7664fea7-8b07-4bf5-9c5d-ba26ba0c921b" src="https://github.com/user-attachments/assets/9cb28eb8-842b-4f4f-befb-2f55104523f6" />
+<img width="1600" height="1200" alt="5affcae2-b9f5-43e7-87a5-85cce7f40232" src="https://github.com/user-attachments/assets/f38fc020-5af0-43b4-8868-90de6daff9ee" />
+<img width="1600" height="1200" alt="1165dc8b-5acb-4b50-8832-a2f49b8235bd" src="https://github.com/user-attachments/assets/e5bd8422-f7f9-40af-a60a-43bcd766fa16" />
+
 # OUTPUT GRAPH :
-<img width="720" height="516" alt="image" src="https://github.com/user-attachments/assets/2b15b827-302f-477f-85b3-44c4aa47e58c" />
+<img width="1600" height="1200" alt="ae18e5c0-b484-4fc6-8917-88ef59addf84" src="https://github.com/user-attachments/assets/736fa4da-a5bc-4ffb-a0b7-6e7df7f66eb8" />
+
 
 # RESULT :
-The FIR filter was designed using Rectangular window.
+<img width="1600" height="1200" alt="61f91ab4-5130-4f68-976f-5cebefed10bc" src="https://github.com/user-attachments/assets/181e53a1-3b33-4a43-a72e-e343a60e0b53" />
+
