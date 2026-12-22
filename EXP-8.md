@@ -30,43 +30,12 @@ Where hd(n) is ideal impulse response.
 5.	Plot magnitude & phase
 
 # MATLAB CODE :
-clc; clear; close all;
-% Specifications
-N = 7; % Filter order
-wc = 0.8*pi; % Cutoff frequency
-M = N/2; % Midpoint
-n = 0:N;
-% Ideal high-pass filter impulse response
-hd = zeros(1, N+1);
-for k = 1:length(n)
- if n(k) == M
- hd(k) = 1 - wc/pi;
- else
- hd(k) = -sin(wc*(n(k)-M)) / (pi*(n(k)-M));
- end
-end
-% Hamming window
-w = 0.54 - 0.46*cos(2*pi*n/N);
-% Actual FIR HPF
-h = hd .* w;
-% Display Results
-disp('Impulse Response h(n):');
-disp(h);
-% Frequency Response
-[H, w_freq] = freqz(h, 1, 512);
-% Plot Magnitude
-figure;
-subplot(2,1,1);
-plot(w_freq/pi, abs(H), 'LineWidth',1.5);
-title('Magnitude Response of FIR High-Pass Filter');
-xlabel('\omega/\pi'); ylabel('|H(\omega)|'); grid on;
-% Plot Phase
-subplot(2,1,2);
-plot(w_freq/pi, angle(H), 'LineWidth',1.5);
-title('Phase Response');
-xlabel('\omega/\pi'); ylabel('Phase (radians)'); grid on;
+<img width="900" height="1600" alt="eaca9761-c03b-4e25-8607-009eda44fc0d" src="https://github.com/user-attachments/assets/a7be19e5-7431-4c26-a05c-16a7f4a59094" />
+<img width="900" height="1600" alt="dba2ee3b-94bf-49cc-9e47-a03e02f9a117" src="https://github.com/user-attachments/assets/c3644368-7b54-49ac-899d-af513d6ba2c8" />
+
 # OUTPUT GRAPH :
-<img width="720" height="522" alt="image" src="https://github.com/user-attachments/assets/7c97974a-0baf-4864-aad4-8bbf4de91014" />
+<img width="900" height="1600" alt="0d4e29af-87ad-4217-837d-cf8134b7d9cd" src="https://github.com/user-attachments/assets/6c5809f4-4b85-4501-9d26-82aee5b33c4a" />
+
 
 # RESULT :
-The FIR filter was designed using Hamming window .
+<img width="900" height="1600" alt="dfa2fb82-6a30-483e-8f88-4ec6fd0a8264" src="https://github.com/user-attachments/assets/2b9c504f-3756-4fda-9c61-e4325883176e" />
